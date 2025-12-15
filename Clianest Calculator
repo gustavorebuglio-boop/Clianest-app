@@ -1,0 +1,18 @@
+clianest-app/
+├── components/
+│   ├── DrugAssistant.tsx
+│   ├── Icons.tsx
+│   ├── InfusionCalculator.tsx
+│   └── InstallPrompt.tsx
+├── services/
+│   └── geminiService.ts
+├── App.tsx
+├── index.html
+├── index.tsx
+├── manifest.json
+├── metadata.json
+├── package.json
+├── sw.js
+├── tsconfig.json
+├── types.ts
+└── vite.config.ts
